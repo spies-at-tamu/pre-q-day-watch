@@ -1,0 +1,34 @@
+# Pre-Q-Day Watch
+
+> A daily web tracker for the post-quantum transition, run by Mengxiao Wang and Nitesh Saxena at the SPIES Lab, Texas A&M University. Every day it makes a TLS handshake with about 15,000 websites (the Tranco top 10,000 and every .edu, .gov and .mil domain in the Tranco top million) and records whether each site uses a post-quantum key exchange and whether its certificate chain has a certificate authority with a P-256 key, which Chrome plans to stop trusting on 15 March 2027.
+
+Latest scan: as of 18 December 2026, 3,132 of the 13,121 websites that answered the daily check of Pre-Q-Day Watch at Texas A&M University still chain to a certificate authority with a P-256 key, which Chrome plans to stop trusting on 15 March 2027, including 21% of .gov and .mil sites and 19% of .edu sites. Google Trust Services intermediates sign 3,012 of these 3,132 chains. 68.1% of the sites already use a post-quantum key exchange.
+
+Pre-Q-Day is 2 December 2026, when the U.S. National Security Agency (NSA) urged an immediate move to post-quantum cryptography after reports of AI-assisted advances in cryptanalysis. The tracker is named after that day, as a precursor to Q-Day, the day on which quantum computers break classical cryptography. Pre-Q-Day Watch is run by the SPIES Lab; it is not a project of the NSA.
+
+## The tracker
+
+- [Pre-Q-Day Watch](https://spies-at-tamu.github.io/pre-q-day-watch/): the headline count, the countdown to 15 March 2027, the latest scan by group (all sites, the top 10,000, .edu, and .gov and .mil), countries, a timeline, the companies and agencies behind the statements of 2 December, the certificate authorities with a P-256 key, and the changes since the previous scan. The numbers are in the HTML itself, so the page reads without JavaScript.
+- [Check a site](https://spies-at-tamu.github.io/pre-q-day-watch/?host=example.com): replace example.com with any hostname to test that site now.
+- [If you are affected](https://spies-at-tamu.github.io/pre-q-day-watch/#fix): how to check a certificate chain, get a chain without a P-256 CA key and turn on post-quantum key exchange, and what the grades A to D mean.
+- [Who has to act](https://spies-at-tamu.github.io/pre-q-day-watch/#who-fixes): a new certificate without a P-256 CA key is enough, and the affected sites split by whether their certificate comes from Cloudflare or Google.
+- [What the scan does not show](https://spies-at-tamu.github.io/pre-q-day-watch/#limits): two host names per site, IPv4 only, the CDN's server rather than the origin, sites rather than traffic, and a Chrome-like client.
+- [How we measure](https://spies-at-tamu.github.io/pre-q-day-watch/#method): the site list, the daily handshakes from more than one network, how certificate chains are built, and the method versions.
+- [For press](https://spies-at-tamu.github.io/pre-q-day-watch/#press): a sentence with the latest numbers that can be quoted as it is, the credit line and a contact address.
+
+## Follow
+
+- [Daily changes](https://spies-at-tamu.github.io/pre-q-day-watch/feed.xml): Atom feed of sites that moved to a new chain or turned on post-quantum key exchange.
+- [Weekly summary](https://github.com/spies-at-tamu/pre-q-day-watch-updates/releases): a short summary every Monday, also as a [feed](https://github.com/spies-at-tamu/pre-q-day-watch-updates/releases.atom).
+- [Key dates](https://spies-at-tamu.github.io/pre-q-day-watch/dates.ics): calendar file with Chrome's announcement and 15 March 2027.
+- [Ask us to follow a site](https://github.com/spies-at-tamu/pre-q-day-watch-updates/issues/new?template=request-site.yml): one hostname per request; we check it right away and then once a day.
+
+## Credit
+
+Mengxiao Wang and Nitesh Saxena, SPIES Lab, Texas A&M University, Pre-Q-Day Watch, https://spies-at-tamu.github.io/pre-q-day-watch/
+
+## Optional
+
+- [Countdown widget](https://spies-at-tamu.github.io/pre-q-day-watch/widget.html): the countdown for embedding in another page.
+- [SPIES Lab public tools](https://spies-at-tamu.github.io/): all public tools of the lab.
+- [SPIES Lab website](https://spies.engr.tamu.edu/): research, people and publications.
