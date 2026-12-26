@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eldorado.gg: post-quantum key exchange and P-256 CA check, Pre-Q-Day Watch</title>
+<meta name="description" content="eldorado.gg in the daily scan of 25 December 2026: Chrome plans to show a certificate warning from 15 March 2027. Key exchange X25519MLKEM768 (post-quantum hybrid); certificate key P-256; P-256 CA WE1.">
+<link rel="canonical" href="https://spies-at-tamu.github.io/pre-q-day-watch/site/eldorado.gg/">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap head-row"><div class="brand-box"><a class="brand" href="../../"><img src="../../icon.svg" alt="" width="22" height="22">Pre-Q-Day Watch</a><p class="authors"><b>Mengxiao Wang</b> and <b>Nitesh Saxena</b><span>, <a href="https://spies.engr.tamu.edu/">SPIES Lab</a>, Texas A&amp;M University</span></p></div><nav class="head-nav" aria-label="Shortcuts"><a href="../../#check">Check a site</a><a href="../../#methodology">Method</a></nav></div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../../">Pre-Q-Day Watch</a> › <a href="../../#sites">Sites</a> › eldorado.gg</p>
+<h1 class="site-h1">eldorado.gg</h1>
+<p class="site-sub"><b class="g g-B">B</b><a href="../../#grades">Grade B</a> · Tranco rank 5,896 · daily scan of 25 December 2026</p>
+<div class="verdict-card bad"><h2>Chrome plans to show a certificate warning from 15 March 2027</h2><p>www.eldorado.gg chains to the P-256 CA WE1. Chrome plans to stop trusting CA keys on P-256 on 15 March 2027, so the site needs a certificate from a chain without a P-256 CA key before then.</p></div>
+<section class="sec"><h2>Key exchange</h2><div class="tablewrap"><table class="pqw-table kv"><tbody><tr><td>Key exchange</td><td>X25519MLKEM768 (post-quantum hybrid)</td></tr><tr><td>Protocol</td><td>TLSv1.3, TLS_AES_256_GCM_SHA384</td></tr><tr><td>Name measured</td><td>www.eldorado.gg, the name that serves the pages</td></tr><tr><td>TLS endpoint</td><td>a CDN (Cloudflare)</td></tr></tbody></table></div></section>
+<section class="sec"><h2>Certificate chain of www.eldorado.gg</h2><ul class="chain"><li><span class="role">Site certificate</span> <b>www.eldorado.gg</b> <span class="key">P-256</span><br><span class="role"></span> <small class="muted">issued by WE1, valid until 2027-01-27</small></li><li class="p256"><span class="role">Intermediate CA</span> <b>WE1</b> <span class="key">P-256</span> <b class="bad">P-256 CA: Chrome stops trusting it on 15 March 2027</b><br><span class="role"></span> <small class="muted">Google Trust Services</small></li><li><span class="role">Root CA</span> <b>GTS Root R4</b> <span class="key">P-384</span><br><span class="role"></span> <small class="muted">in Mozilla's root store; servers usually do not send it</small></li></ul></section>
+<section class="sec"><h2>What the site's operator can do</h2><ul class="pqw-advice"><li>Before 15 March 2027, this site needs a certificate whose chain has no P-256 CA key. With Cloudflare's free certificates the site cannot choose the CA: Cloudflare picks it and can change it at each renewal, and CAA records do not change that. The options are Cloudflare's paid Advanced certificates with Let's Encrypt chosen for every certificate pack that covers this name, or uploading the site's own certificate whose intermediate is not P-256 and renewing it before it expires (when an uploaded certificate expires, Cloudflare falls back to its own).</li></ul>
+<p class="note">These notes are general and come from our daily scan. The site's other name (with or without www.) can be a different server, and a site can answer differently elsewhere. We measure how the web changes; this is not a security audit of the site. A new certificate can come with a different chain, so check the chain again after any change.</p>
+<div class="actions"><a class="btn" href="../../?host=eldorado.gg#check">Check it again now</a><a class="btn quiet" href="../../#fix">If you are affected</a><a class="btn quiet" href="../../#limits">What the scan does not show</a></div></section>
+<p class="note">Daily scan of 25 December 2026, method version 1.3. This page shows the latest scan only. How we measure: <a href="../../#method">Method</a>.</p>
+</main>
+<footer class="site-foot"><div class="wrap foot-row"><p>© 2026 Mengxiao Wang, Nitesh Saxena, SPIES Lab, Texas A&amp;M University.</p><p><a href="../../">Pre-Q-Day Watch</a> <a href="../../#press">For press</a> <a href="https://spies.engr.tamu.edu/">SPIES Lab</a></p></div></footer>
+</body>
+</html>
